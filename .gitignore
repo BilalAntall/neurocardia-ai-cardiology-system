@@ -1,0 +1,45 @@
+.env
+.env.*
+!.env.example
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Local exports / temporary extraction workspace
+report_text.txt
+assets/extracted-images/
+assets/report-pages/
+
+# Source code is intentionally not part of this showcase repository
+src/
+backend/
+frontend/
+models/
+checkpoints/
+
+# Medical/private data
+*.dcm
+*.dicom
+*.edf
+*.hea
+*.dat
+*.mat
+*.npy
+*.npz
+*.csv
+*.xlsx
+*.db
+*.sqlite
+*.sqlite3
+
+# Build/runtime noise
+node_modules/
+dist/
+build/
+venv/
+.venv/
+
+# OS metadata
+.DS_Store
+Thumbs.db
